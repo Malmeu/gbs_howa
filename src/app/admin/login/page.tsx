@@ -127,12 +127,6 @@ export default function AdminLoginPage() {
                 </>
               )}
             </button>
-
-            <div className="text-center pt-2">
-              <span className="text-[11px] text-stone-500">
-                Mot de passe par défaut : <strong className="text-stone-300">gbs2009!</strong>
-              </span>
-            </div>
           </form>
         </div>
       </div>
