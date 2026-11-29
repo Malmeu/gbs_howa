@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 42" width="175" height="42">
+  <rect x="0" y="2" width="175" height="38" rx="6" fill="#002D62"/>
+  <!-- Emblème APICIL -->
+  <circle cx="24" cy="21" r="8" fill="#F47920"/>
+  <!-- Typographie APICIL -->
+  <text x="40" y="27" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="18" fill="#FFFFFF" letter-spacing="0.5">APICIL</text>
+</svg>

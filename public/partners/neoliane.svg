@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 42" width="180" height="42">
+  <!-- Emblème Néoliane officiel : Soleil / Pétales dynamiques corail #EF8354 -->
+  <g transform="translate(4, 7)">
+    <circle cx="14" cy="14" r="14" fill="#03579E"/>
+    <!-- Pétales / Rayons corail -->
+    <circle cx="14" cy="7" r="3.5" fill="#EF8354"/>
+    <circle cx="21" cy="14" r="3.5" fill="#EF8354"/>
+    <circle cx="14" cy="21" r="3.5" fill="#EF8354"/>
+    <circle cx="7" cy="14" r="3.5" fill="#EF8354"/>
+    <circle cx="14" cy="14" r="2" fill="#FFFFFF"/>
+  </g>
+  <text x="38" y="24" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="20" fill="#03579E" letter-spacing="-0.3">néoliane</text>
+  <text x="39" y="34" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="9" fill="#EF8354" letter-spacing="0.8">SANTÉ &amp; PRÉVOYANCE</text>
+</svg>

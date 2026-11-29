@@ -1,0 +1,95 @@
+[
+  {
+    "id": "GBS-2026-992144",
+    "createdAt": "2026-11-29T09:39:13.498Z",
+    "updatedAt": "2026-11-29T09:39:13.499Z",
+    "status": "NOUVEAU",
+    "notes": "Message reçu depuis le formulaire de contact",
+    "data": {
+      "branch": "contact-general",
+      "civilite": "M.",
+      "prenom": "Thomas",
+      "nom": "Bernard",
+      "email": "t.bernard.test@gmail.com",
+      "telephone": "06 99 88 77 66",
+      "message": "Bonjour, je souhaite un audit complet de mes contrats de prévoyance et mutuelle pour mon cabinet médical.",
+      "creneauRappel": "Matin (8h - 12h)",
+      "rgpdConsent": true
+    }
+  },
+  {
+    "id": "GBS-2026-849102",
+    "createdAt": "2026-11-29T07:53:21.190Z",
+    "updatedAt": "2026-11-29T07:53:21.190Z",
+    "status": "NOUVEAU",
+    "notes": "Nouveau lead web prioritaire. Intéressé par optimisation Madelin BNC.",
+    "data": {
+      "branch": "prevoyance",
+      "statutPro": "Profession Libérale",
+      "revenuAnnuel": "80 000 € à 120 000 €",
+      "garantiesPrioritaires": [
+        "Maintien de revenus (IJ)",
+        "Invalidité Pro",
+        "Frais Généraux"
+      ],
+      "civilite": "M.",
+      "prenom": "Alexandre",
+      "nom": "Dumont",
+      "email": "a.dumont.avocat@gmail.com",
+      "telephone": "06 42 19 88 34",
+      "codePostal": "75016",
+      "ville": "Paris 16e",
+      "creneauRappel": "Matin (9h-12h)",
+      "rgpdConsent": true,
+      "utmSource": "google",
+      "utmMedium": "cpc",
+      "utmCampaign": "prevoyance-tns-paris"
+    }
+  },
+  {
+    "id": "GBS-2026-831920",
+    "createdAt": "2026-11-29T05:28:21.190Z",
+    "updatedAt": "2026-11-29T06:28:21.190Z",
+    "status": "A_RAPPELER",
+    "notes": "A rappeler cet après-midi pour récupérer tableau d'amortissement Banque Populaire.",
+    "data": {
+      "branch": "assurance-emprunteur",
+      "typeProjet": "Résidence Principale",
+      "capitalRestantDu": 420000,
+      "situationEmprunteur": "Co-emprunteur",
+      "civilite": "Mme",
+      "prenom": "Claire",
+      "nom": "Lemoine",
+      "email": "claire.lemoine75@orange.fr",
+      "telephone": "06 18 55 92 10",
+      "codePostal": "92100",
+      "ville": "Boulogne-Billancourt",
+      "creneauRappel": "Après-midi (14h-18h30)",
+      "rgpdConsent": true,
+      "utmSource": "seo",
+      "utmMedium": "organic"
+    }
+  },
+  {
+    "id": "GBS-2026-810452",
+    "createdAt": "2026-11-28T08:28:21.190Z",
+    "updatedAt": "2026-11-28T14:28:21.190Z",
+    "status": "DEVIS_ENVOYE",
+    "notes": "Devis SwissLife Santé Senior envoyé. Gain estimé : 48€/mois avec renfort dentaire.",
+    "data": {
+      "branch": "mutuelle-sante",
+      "regimeSocial": "Retraité / Senior",
+      "beneficiaires": "Moi et mon conjoint",
+      "dateEffet": "Dès que possible",
+      "civilite": "M.",
+      "prenom": "Gérard",
+      "nom": "Moreau",
+      "email": "gerard.moreau.pro@wanadoo.fr",
+      "telephone": "01 45 20 18 77",
+      "codePostal": "75016",
+      "ville": "Paris 16e",
+      "creneauRappel": "Midi (12h-14h)",
+      "rgpdConsent": true
+    }
+  }
+]

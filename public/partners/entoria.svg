@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <g transform="translate(4, 7)">
+    <circle cx="14" cy="14" r="14" fill="#2563EB"/>
+    <path d="M14 0 C21 0 28 7 28 14 C21 14 14 7 14 0 Z" fill="#F97316"/>
+    <circle cx="14" cy="14" r="5" fill="#FFFFFF"/>
+  </g>
+  <text x="40" y="28" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="21" fill="#2563EB" letter-spacing="1">ENTORIA</text>
+</svg>

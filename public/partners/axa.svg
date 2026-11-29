@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 42" width="110" height="42">
+  <rect x="2" y="1" width="106" height="40" rx="6" fill="#00008F"/>
+  <!-- Diagonale rouge officielle AXA -->
+  <polygon points="72,1 86,1 62,41 48,41" fill="#FF1744"/>
+  <!-- Typographie AXA -->
+  <text x="55" y="29" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="25" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">AXA</text>
+</svg>

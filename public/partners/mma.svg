@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 42" width="160" height="42">
+  <!-- 3 formes iconiques MMA -->
+  <g transform="translate(4, 7)">
+    <rect x="0" y="2" width="9" height="24" rx="4.5" fill="#0055A5"/>
+    <rect x="10" y="0" width="9" height="28" rx="4.5" fill="#84BD00"/>
+    <rect x="20" y="4" width="9" height="20" rx="4.5" fill="#FF8200"/>
+  </g>
+  <text x="40" y="29" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="26" fill="#0055A5" letter-spacing="-0.5">MMA</text>
+</svg>

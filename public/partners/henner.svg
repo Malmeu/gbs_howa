@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 42" width="160" height="42">
+  <g transform="translate(4, 7)">
+    <polygon points="0,0 18,0 24,14 6,14" fill="#1A365D"/>
+    <polygon points="6,14 24,14 18,28 0,28" fill="#FF6B00"/>
+    <polygon points="12,7 28,7 22,21 6,21" fill="#0284C7" opacity="0.8"/>
+  </g>
+  <text x="42" y="29" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="23" fill="#1A365D" letter-spacing="1.2">HENNER</text>
+</svg>

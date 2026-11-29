@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 42" width="160" height="42">
+  <!-- M géométrique MetLife -->
+  <g transform="translate(4, 7)">
+    <polygon points="0,28 0,6 8,16 8,28" fill="#0090DA"/>
+    <polygon points="8,16 16,6 24,16 16,26" fill="#A4D65E"/>
+    <polygon points="16,26 24,16 24,28" fill="#0090DA"/>
+  </g>
+  <text x="36" y="28" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="22" fill="#0090DA">Met<tspan fill="#1E293B">Life</tspan></text>
+</svg>

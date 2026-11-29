@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <g transform="translate(4, 6)">
+    <rect x="0" y="0" width="30" height="30" rx="7" fill="#7C3AED"/>
+    <polygon points="15,6 24,15 15,24 6,15" fill="#EC4899"/>
+    <circle cx="15" cy="15" r="4" fill="#FFFFFF"/>
+  </g>
+  <text x="42" y="24" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="20" fill="#7C3AED" letter-spacing="1">SPVIE</text>
+  <text x="43" y="34" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="8" fill="#64748B" letter-spacing="1.5">ASSURANCES</text>
+</svg>

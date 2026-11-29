@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 42" width="175" height="42">
+  <rect x="0" y="2" width="175" height="38" rx="6" fill="#0C2340"/>
+  <!-- Emblème AG2R La Mondiale -->
+  <circle cx="22" cy="21" r="10" fill="#00A3E0"/>
+  <circle cx="22" cy="21" r="5" fill="#0C2340"/>
+  <!-- Typographie AG2R LA MONDIALE -->
+  <text x="38" y="22" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="14" fill="#FFFFFF" letter-spacing="0.5">AG2R</text>
+  <text x="38" y="32" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="9" fill="#00A3E0" letter-spacing="0.8">LA MONDIALE</text>
+</svg>

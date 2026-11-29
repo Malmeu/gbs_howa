@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <g fill="#003780">
+    <text x="4" y="30" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="26" letter-spacing="-0.5">Allianz</text>
+    <!-- Symbole Allianz cercle et 3 piliers -->
+    <g transform="translate(126, 6)">
+      <circle cx="15" cy="15" r="14" fill="none" stroke="#003780" stroke-width="2.6"/>
+      <rect x="8" y="8" width="3" height="14" rx="1.5" fill="#003780"/>
+      <rect x="13.5" y="5" width="3" height="17" rx="1.5" fill="#003780"/>
+      <rect x="19" y="8" width="3" height="14" rx="1.5" fill="#003780"/>
+    </g>
+  </g>
+</svg>

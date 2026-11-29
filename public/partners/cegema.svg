@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 42" width="170" height="42">
+  <g transform="translate(4, 7)">
+    <polygon points="14,0 28,14 14,28 0,14" fill="#DC2626"/>
+    <circle cx="14" cy="14" r="5" fill="#FFFFFF"/>
+  </g>
+  <text x="40" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="20" fill="#DC2626" letter-spacing="1">CEGEMA</text>
+  <text x="41" y="35" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="8.5" fill="#64748B" letter-spacing="1">GROUPE KEREIS</text>
+</svg>
